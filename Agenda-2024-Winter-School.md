@@ -11,7 +11,7 @@ Date/time/Location: TBD
 - pygeoapi tour, without installing (@tomkralidis)
 
 ## Day 2 - OGC API Deep Dive
-- OGC API - Common 
+- OGC API - Common (@doublebyte1)
 - OGC API - Maps (@tomkralidis)
 - OGC API - Tiles (@doublebyte1)
 - OGC API - Features (@doublebyte1)
