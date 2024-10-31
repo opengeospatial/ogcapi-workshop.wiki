@@ -30,4 +30,4 @@ Date/time/Location: TBD
     - tiles (@doublebyte1)
     - maps (@tomkralidis)
     - metadata (@tomkralidis)
-  - conclusion (@tomkralidis)
+  - Introduction to the Hackathon (@tomkralidis)
