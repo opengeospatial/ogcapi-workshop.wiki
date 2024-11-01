@@ -8,6 +8,7 @@ Date/time/Location: TBD
 - Compliance and certification (@tomkralidis)
 - OGC API Roadmap (@tomkralidis)
 - Transition and migration (@tomkralidis)
+- Security (@tomkralidis)
 - pygeoapi tour, without installing (@tomkralidis)
 
 ## Day 2 - OGC API Deep Dive
@@ -30,4 +31,5 @@ Date/time/Location: TBD
     - tiles (@doublebyte1)
     - maps (@tomkralidis)
     - metadata (@tomkralidis)
+    - security (@tomkralidis)
   - Introduction to the Hackathon (@tomkralidis)
