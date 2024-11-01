@@ -32,4 +32,5 @@ Date/time/Location: TBD
     - maps (@tomkralidis)
     - metadata (@tomkralidis)
   - security (@tomkralidis)
+  - user interfaces (@tomkralidis)
   - Introduction to the Hackathon (@tomkralidis)
