@@ -9,28 +9,25 @@ Date/time/Location: TBD
 - OGC API Roadmap (@tomkralidis)
 - Transition and migration (@tomkralidis)
 - Security (@tomkralidis)
+- pygeoapi introduction (@tomkralidis)
+- pygeoapi workshop environment setup
 - pygeoapi tour, installation (@tomkralidis)
 
-## Day 2 - OGC API Deep Dive
+## Day 2 - OGC API Deep Dive and pygeoapi exercises
+- pygeoapi introduction (@tomkralidis)
+- pygeoapi workshop environment setup
+- pygeoapi data publishing
+  - your first dataset (@doublebyte1)
 - OGC API - Common (@doublebyte1)
-- OGC API - Maps (@tomkralidis)
-- OGC API - Tiles (@doublebyte1)
-- OGC API - Features (@doublebyte1)
-- OGC API - Records (@tomkralidis) 
-- OGC API - Styles (@doublebyte1)
-- More Standards, if we have time
-- Getting involved
+- OGC API - Maps and pygeoapi map providers (@tomkralidis)
+- OGC API - Tiles and pygeoapi tile providers (@doublebyte1)and pygeoapi map providers
+- OGC API - Features and pygeoapi feature providers (@doublebyte1)
 
 ## Day 3 - pygeoapi
-  - introduction (@tomkralidis)
-  - workshop environment setup
-  - standards and building blocks (@doublebyte1)
-  - data publishing
-    - your first dataset (@doublebyte1)
-    - vector data (OGR, ArcGIS, ES) (@doublebyte1)
-    - tiles (@doublebyte1)
-    - maps (@tomkralidis)
-    - metadata (@tomkralidis)
-  - security (@tomkralidis)
-  - user interfaces (@tomkralidis)
-  - Introduction to the Hackathon (@tomkralidis)
+- OGC API - Records and pygeoapi record providers (@tomkralidis) 
+- OGC API - Styles (@doublebyte1)
+- More Standards, if we have time
+- pygeoapi security (@tomkralidis)
+- user interfaces (@tomkralidis)
+- Getting involved (OGC, OSGeo, pygeoapi)
+- Introduction to the Hackathon (@tomkralidis/@doublebyte1)
