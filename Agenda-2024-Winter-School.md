@@ -9,7 +9,7 @@ Date/time/Location: TBD
 - OGC API Roadmap (@tomkralidis)
 - Transition and migration (@tomkralidis)
 - Security (@tomkralidis)
-- pygeoapi tour, without installing (@tomkralidis)
+- pygeoapi tour, installation (@tomkralidis)
 
 ## Day 2 - OGC API Deep Dive
 - OGC API - Common (@doublebyte1)
