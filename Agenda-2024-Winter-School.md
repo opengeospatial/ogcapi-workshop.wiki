@@ -22,9 +22,10 @@ Date/time/Location: TBD
   - your first dataset (@doublebyte1)
 - OGC API - Features and pygeoapi feature providers (@doublebyte1)
 - OGC API - Maps and pygeoapi map providers (@tomkralidis)
-- OGC API - Tiles and pygeoapi tile providers (@doublebyte1)
+
 
 ## Day 3 - pygeoapi
+- OGC API - Tiles and pygeoapi tile providers (@doublebyte1)
 - OGC API - Records and pygeoapi record providers (@tomkralidis) 
 - OGC API - Styles (@doublebyte1)
 - More Standards, if we have time
