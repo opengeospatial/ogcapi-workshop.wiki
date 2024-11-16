@@ -18,10 +18,11 @@ Date/time/Location: TBD
 - pygeoapi workshop environment setup
 - pygeoapi data publishing
   - your first dataset (@doublebyte1)
+- OGC API overview (@doublebyte1)
 - OGC API - Common (@doublebyte1)
-- OGC API - Maps and pygeoapi map providers (@tomkralidis)
-- OGC API - Tiles and pygeoapi tile providers (@doublebyte1)and pygeoapi map providers
 - OGC API - Features and pygeoapi feature providers (@doublebyte1)
+- OGC API - Maps and pygeoapi map providers (@tomkralidis)
+- OGC API - Tiles and pygeoapi tile providers (@doublebyte1)
 
 ## Day 3 - pygeoapi
 - OGC API - Records and pygeoapi record providers (@tomkralidis) 
