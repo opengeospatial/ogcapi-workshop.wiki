@@ -16,10 +16,10 @@ Date/time/Location: TBD
 ## Day 2 - OGC API Deep Dive and pygeoapi exercises
 - pygeoapi introduction (@tomkralidis)
 - pygeoapi workshop environment setup (@t)mkralidis)
-- pygeoapi data publishing
-  - your first dataset (@doublebyte1)
 - OGC API overview (@doublebyte1)
 - OGC API - Common (@doublebyte1)
+- pygeoapi data publishing
+  - your first dataset (@doublebyte1)
 - OGC API - Features and pygeoapi feature providers (@doublebyte1)
 - OGC API - Maps and pygeoapi map providers (@tomkralidis)
 - OGC API - Tiles and pygeoapi tile providers (@doublebyte1)
