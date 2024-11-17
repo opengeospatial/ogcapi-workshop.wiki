@@ -31,5 +31,5 @@ Date/time/Location: TBD
 - More Standards, if we have time
 - pygeoapi security (@tomkralidis)
 - user interfaces (@tomkralidis)
-- Getting involved (OGC, OSGeo, pygeoapi)
+- Getting involved ([OGC](https://ogcapi-workshop.ogc.org/getting-involved), [OSGeo](https://docs.google.com/presentation/d/1SikhWZArAzDD3Jd__kXAXiz-l15UPRwnn_fN2iPKTfM), [pygeoapi](https://pygeoapi.io/community))
 - Introduction to the Hackathon (@tomkralidis/@doublebyte1)
