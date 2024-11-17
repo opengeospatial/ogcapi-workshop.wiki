@@ -31,7 +31,7 @@ Date/time/Location: TBD
 - OGC API - Processes (@tomkralidis)
 - Getting involved ([OGC](https://ogcapi-workshop.ogc.org/getting-involved), [OSGeo](https://docs.google.com/presentation/d/1SikhWZArAzDD3Jd__kXAXiz-l15UPRwnn_fN2iPKTfM), [pygeoapi](https://pygeoapi.io/community))
 - Open questions - ask us anything!
-- Introduction to the Hackathon (@tomkralidis/@doublebyte1)
+- Introduction to the TechSprint (Sumit/@tomkralidis/@doublebyte1)
   - pygeoapi security (@tomkralidis)
   - user interfaces (@tomkralidis)
 
