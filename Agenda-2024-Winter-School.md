@@ -1,6 +1,6 @@
-# Agenda (time zone is in IST):
+# Agenda
 
-Date/time/Location: TBD
+Date/time/Location: [2024-11-15 - 2024-11-17 IIIT Hyderabad, India](https://docs.google.com/document/d/1_ZiwzYlRheAlhsAjdjq2sV8twjImalFMw8jHaR8Dkwo)
 
 ## Day 1 - Warm Up
 - Background and context (@tomkralidis)
