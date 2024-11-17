@@ -26,8 +26,8 @@ Date/time/Location: TBD
 
 ## Day 3 - pygeoapi
 - OGC API - Tiles and pygeoapi tile providers (@doublebyte1)
-- OGC API - Records and pygeoapi record providers (@tomkralidis) 
 - OGC API - Styles (@doublebyte1)
+- OGC API - Records and pygeoapi record providers (@tomkralidis) 
 - More Standards, if we have time
 - pygeoapi security (@tomkralidis)
 - user interfaces (@tomkralidis)
