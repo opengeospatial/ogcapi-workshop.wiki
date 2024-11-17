@@ -27,8 +27,8 @@ Date/time/Location: TBD
 ## Day 3 - pygeoapi
 - OGC API - Tiles and pygeoapi tile providers (@doublebyte1)
 - OGC API - Styles (@doublebyte1)
-- OGC API - Records and pygeoapi record providers (@tomkralidis) 
-- More Standards, if we have time
+- OGC API - Records and pygeoapi record providers (@tomkralidis)
+- OGC API - Processes (@tomkralidis)
 - Getting involved ([OGC](https://ogcapi-workshop.ogc.org/getting-involved), [OSGeo](https://docs.google.com/presentation/d/1SikhWZArAzDD3Jd__kXAXiz-l15UPRwnn_fN2iPKTfM), [pygeoapi](https://pygeoapi.io/community))
 - Open questions - ask us anything!
 - Introduction to the Hackathon (@tomkralidis/@doublebyte1)
